@@ -1,0 +1,125 @@
+------------------------------------------------------------
+TimeQuest Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1000mV 85C Model Setup 'CLK'
+Slack : -17.276
+TNS   : -2956.672
+
+Type  : Slow 1000mV 85C Model Setup 'uart:uart|baud:iBAUD|baud_clk'
+Slack : -2.385
+TNS   : -79.526
+
+Type  : Slow 1000mV 85C Model Hold 'CLK'
+Slack : -0.878
+TNS   : -0.878
+
+Type  : Slow 1000mV 85C Model Hold 'uart:uart|baud:iBAUD|baud_clk'
+Slack : 0.056
+TNS   : 0.000
+
+Type  : Slow 1000mV 85C Model Recovery 'CLK'
+Slack : -1.466
+TNS   : -1.466
+
+Type  : Slow 1000mV 85C Model Recovery 'uart:uart|baud:iBAUD|baud_clk'
+Slack : -0.850
+TNS   : -1.700
+
+Type  : Slow 1000mV 85C Model Removal 'uart:uart|baud:iBAUD|baud_clk'
+Slack : 1.044
+TNS   : 0.000
+
+Type  : Slow 1000mV 85C Model Removal 'CLK'
+Slack : 1.820
+TNS   : 0.000
+
+Type  : Slow 1000mV 85C Model Minimum Pulse Width 'CLK'
+Slack : -4.000
+TNS   : -798.171
+
+Type  : Slow 1000mV 85C Model Minimum Pulse Width 'uart:uart|baud:iBAUD|baud_clk'
+Slack : -1.763
+TNS   : -88.150
+
+Type  : Slow 1000mV 0C Model Setup 'CLK'
+Slack : -16.586
+TNS   : -2807.113
+
+Type  : Slow 1000mV 0C Model Setup 'uart:uart|baud:iBAUD|baud_clk'
+Slack : -2.337
+TNS   : -76.371
+
+Type  : Slow 1000mV 0C Model Hold 'CLK'
+Slack : -0.880
+TNS   : -0.880
+
+Type  : Slow 1000mV 0C Model Hold 'uart:uart|baud:iBAUD|baud_clk'
+Slack : 0.113
+TNS   : 0.000
+
+Type  : Slow 1000mV 0C Model Recovery 'CLK'
+Slack : -1.424
+TNS   : -1.424
+
+Type  : Slow 1000mV 0C Model Recovery 'uart:uart|baud:iBAUD|baud_clk'
+Slack : -0.875
+TNS   : -1.750
+
+Type  : Slow 1000mV 0C Model Removal 'uart:uart|baud:iBAUD|baud_clk'
+Slack : 1.084
+TNS   : 0.000
+
+Type  : Slow 1000mV 0C Model Removal 'CLK'
+Slack : 1.783
+TNS   : 0.000
+
+Type  : Slow 1000mV 0C Model Minimum Pulse Width 'CLK'
+Slack : -4.000
+TNS   : -798.171
+
+Type  : Slow 1000mV 0C Model Minimum Pulse Width 'uart:uart|baud:iBAUD|baud_clk'
+Slack : -1.763
+TNS   : -88.150
+
+Type  : Fast 1000mV 0C Model Setup 'CLK'
+Slack : -9.384
+TNS   : -1482.014
+
+Type  : Fast 1000mV 0C Model Setup 'uart:uart|baud:iBAUD|baud_clk'
+Slack : -0.879
+TNS   : -24.770
+
+Type  : Fast 1000mV 0C Model Hold 'CLK'
+Slack : -0.616
+TNS   : -0.616
+
+Type  : Fast 1000mV 0C Model Hold 'uart:uart|baud:iBAUD|baud_clk'
+Slack : 0.004
+TNS   : 0.000
+
+Type  : Fast 1000mV 0C Model Recovery 'CLK'
+Slack : -0.397
+TNS   : -0.397
+
+Type  : Fast 1000mV 0C Model Recovery 'uart:uart|baud:iBAUD|baud_clk'
+Slack : -0.068
+TNS   : -0.136
+
+Type  : Fast 1000mV 0C Model Removal 'uart:uart|baud:iBAUD|baud_clk'
+Slack : 0.567
+TNS   : 0.000
+
+Type  : Fast 1000mV 0C Model Removal 'CLK'
+Slack : 1.011
+TNS   : 0.000
+
+Type  : Fast 1000mV 0C Model Minimum Pulse Width 'CLK'
+Slack : -4.000
+TNS   : -799.107
+
+Type  : Fast 1000mV 0C Model Minimum Pulse Width 'uart:uart|baud:iBAUD|baud_clk'
+Slack : -1.763
+TNS   : -88.150
+
+------------------------------------------------------------

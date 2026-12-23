@@ -1,0 +1,28 @@
+
+# Quartus generated files
+db/
+incremental_db/
+greybox_tmp/
+*.qws
+*.bak
+*.sof
+*.pof
+*.jdi
+*.smsg
+*.done
+
+# ModelSim generated files
+work/
+*.cr.mti
+transcript
+tcl_stacktrace.txt
+modelsim.ini
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
