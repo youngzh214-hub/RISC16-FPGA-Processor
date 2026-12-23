@@ -195,3 +195,18 @@ The reported Fmax values are static timing analysis estimates, not measured hard
 This project was completed collaboratively as part of an undergraduate engineering course at Central South University.
 
 The complete processor implementation includes contributions from multiple team members. My individual responsibilities and contributions are described in Section 3.
+
+
+## 10. Reproducing the Simulation
+
+1. Open `RISC16/Simulation/risc16.mpf` in ModelSim SE 10.4.
+2. Select Compile > Compile All.
+3. Start simulation with `work.RISC16_test`.
+4. Execute the following commands:
+
+```tcl
+add wave -r /*
+run 1000 ns
+```
+
+The simulation was reproduced from the downloaded GitHub repository. All four Verilog source files compiled successfully, and the simulation ran for 1000 ns. Some simulation warnings remain.
